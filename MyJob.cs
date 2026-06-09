@@ -7,7 +7,7 @@ public class MyJob
 {
     [TickerFunction(
         "daily-report",
-        cronExpression: "**/10 ****",
+        cronExpression: "*/10 * * * *",    
         taskPriority: TickerTaskPriority.High,
         maxConcurrency: 2
     )]
@@ -21,7 +21,7 @@ public class MyJob
 
     [TickerFunction(
         "send4",
-        cronExpression: "*/2 ****",
+        cronExpression: "*/2 * * * *",     
         taskPriority: TickerTaskPriority.LongRunning,
         maxConcurrency: 2
     )]
